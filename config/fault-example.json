@@ -1,0 +1,47 @@
+{
+  "rules": [
+    {
+      "match": {
+        "function": "03",
+        "requestIndex": 3
+      },
+      "action": "delay",
+      "delayMs": 3000
+    },
+    {
+      "match": {
+        "function": "06"
+      },
+      "action": "silent"
+    },
+    {
+      "match": {
+        "function": "16",
+        "requestIndex": 8
+      },
+      "action": "closeConnection"
+    },
+    {
+      "match": {
+        "function": "04",
+        "requestIndex": 9
+      },
+      "action": "exception",
+      "exceptionCode": 2
+    },
+    {
+      "match": {
+        "function": "03",
+        "requestIndex": 10
+      },
+      "action": "badLength"
+    },
+    {
+      "match": {
+        "function": "03",
+        "requestIndex": 11
+      },
+      "action": "invalidMbap"
+    }
+  ]
+}

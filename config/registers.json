@@ -1,0 +1,50 @@
+{
+  "unitId": 1,
+  "holdingRegisters": [
+    {
+      "address": 0,
+      "type": "uint16",
+      "value": 100,
+      "mode": "fixed"
+    },
+    {
+      "address": 2,
+      "type": "uint16",
+      "value": 0,
+      "mode": "increment",
+      "step": 1
+    },
+    {
+      "address": 10,
+      "type": "float32",
+      "wordOrder": "CDAB",
+      "value": 25.6,
+      "mode": "sine",
+      "amplitude": 10,
+      "offset": 30,
+      "periodMs": 5000
+    },
+    {
+      "address": 20,
+      "type": "int32",
+      "wordOrder": "ABCD",
+      "value": -12345,
+      "mode": "fixed"
+    }
+  ],
+  "inputRegisters": [
+    {
+      "address": 0,
+      "type": "uint16",
+      "value": 7,
+      "mode": "fixed"
+    },
+    {
+      "address": 4,
+      "type": "uint16",
+      "value": 0,
+      "mode": "increment",
+      "step": 2
+    }
+  ]
+}

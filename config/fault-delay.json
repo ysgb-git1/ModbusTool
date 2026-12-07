@@ -1,0 +1,12 @@
+{
+  "rules": [
+    {
+      "match": {
+        "function": "03",
+        "requestIndex": 1
+      },
+      "action": "delay",
+      "delayMs": 1200
+    }
+  ]
+}

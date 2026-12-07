@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ModbusTool/ModbusTool.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ModbusTool.Tests/ModbusTool.Tests.csproj" />
+  </Folder>
+</Solution>
